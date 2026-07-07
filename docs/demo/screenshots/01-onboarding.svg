@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#151916"/>
+  <rect x="80" y="72" width="800" height="496" rx="12" fill="#f7f1e7"/>
+  <circle cx="210" cy="210" r="74" fill="#7fc29c" stroke="#151916" stroke-width="8"/>
+  <text x="330" y="190" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" fill="#151916">Nestling privacy notice</text>
+  <text x="330" y="242" font-family="Segoe UI, sans-serif" font-size="20" fill="#4d554f">Records local app metadata only.</text>
+  <text x="330" y="278" font-family="Segoe UI, sans-serif" font-size="20" fill="#4d554f">No keystrokes, screenshots, chat bodies, or URLs.</text>
+  <rect x="330" y="332" width="220" height="52" rx="8" fill="#d96b70"/>
+  <text x="362" y="366" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#fffaf2">Start companion</text>
+</svg>

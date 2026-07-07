@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#151916"/>
+  <rect x="72" y="64" width="816" height="512" rx="12" fill="#f7f1e7"/>
+  <text x="116" y="124" font-family="Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#151916">Local records</text>
+  <text x="116" y="166" font-family="Segoe UI, sans-serif" font-size="17" fill="#586159">%APPDATA%\com.peterz.nestling\nestling.db</text>
+  <text x="116" y="198" font-family="Segoe UI, sans-serif" font-size="17" fill="#586159">%APPDATA%\com.peterz.nestling\nestling.log</text>
+  <rect x="116" y="240" width="728" height="70" rx="8" fill="#fffaf2" stroke="#d7cab8"/>
+  <text x="144" y="284" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#151916">Code - Nestling main</text>
+  <rect x="116" y="326" width="728" height="70" rx="8" fill="#fffaf2" stroke="#d7cab8"/>
+  <text x="144" y="370" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#151916">Chrome - Tauri docs</text>
+</svg>

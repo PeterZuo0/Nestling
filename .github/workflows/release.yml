@@ -1,0 +1,67 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      version_tag:
+        description: "Release tag, for example v0.5.0"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Build Windows installer
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install frontend dependencies
+        run: npm ci
+
+      - name: Check frontend build
+        run: npm run build
+
+      - name: Test frontend helpers
+        run: npm run test:frontend
+
+      - name: Test Rust backend
+        working-directory: src-tauri
+        run: cargo test
+
+      - name: Build and publish Tauri release
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: ${{ inputs.version_tag || github.ref_name }}
+          releaseName: "Nestling ${{ inputs.version_tag || github.ref_name }}"
+          releaseBody: |
+            Nestling is a local-first desktop companion pet for personal, voluntary self-use.
+
+            Privacy notes:
+            - Records foreground app/process name, window title, active/idle state, reminders, notes, and local summaries.
+            - Does not record keystrokes, screenshots, chat message bodies, browser URLs, or screen contents.
+            - Tray icon is intentionally always visible; there is no silent running mode.
+
+            Windows note:
+            Unsigned builds may trigger Windows SmartScreen or antivirus warnings during early testing.
+          releaseDraft: true
+          prerelease: true
+          args: --target x86_64-pc-windows-msvc

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#202620"/>
+  <rect x="80" y="72" width="800" height="496" rx="12" fill="#f7f1e7"/>
+  <text x="124" y="136" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#151916">Privacy and trust</text>
+  <rect x="124" y="190" width="210" height="120" rx="8" fill="#e9efe9"/>
+  <rect x="374" y="190" width="210" height="120" rx="8" fill="#e9efe9"/>
+  <rect x="624" y="190" width="210" height="120" rx="8" fill="#f3dddd"/>
+  <text x="174" y="260" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#151916">Pause</text>
+  <text x="424" y="260" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#151916">Privacy</text>
+  <text x="670" y="260" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#8c3038">Delete data</text>
+  <text x="124" y="374" font-family="Segoe UI, sans-serif" font-size="19" fill="#586159">Window titles are hidden while privacy mode is on.</text>
+</svg>
